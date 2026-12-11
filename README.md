@@ -4,8 +4,8 @@ Gestor de correo personal para el ordenador y el móvil: todas tus cuentas con s
 
 **Aplicación gratuita para Windows y Android desarrollada por [Masoft.es](https://masoft.es)**
 
-- **Windows 2.9.6:** [instalador](https://github.com/MaSoft/MABuzones/releases/download/escritorio-v2.9.6/MABuzones_Setup_v2.9.6.exe) o [ejecutable único](https://github.com/MaSoft/MABuzones/releases/download/escritorio-v2.9.6/MABuzones_v2.9.6.exe)
-- **Android 1.9.7:** [APK](https://github.com/MaSoft/MABuzones/releases/download/android-v1.9.7/MABuzones-1.9.7.apk)
+- **Windows 3.3.0:** [instalador](https://github.com/MaSoft/MABuzones/releases/download/escritorio-v3.3.0/MABuzones_Setup_v3.3.0.exe) o [ejecutable único](https://github.com/MaSoft/MABuzones/releases/download/escritorio-v3.3.0/MABuzones_v3.3.0.exe)
+- **Android 2.2.0:** [APK](https://github.com/MaSoft/MABuzones/releases/download/android-v2.2.0/MABuzones-2.2.0.apk)
 
 Más información y los manuales también en [masoft.es](https://masoft.es/descargas.html#mabuzones).
 
@@ -13,12 +13,12 @@ Más información y los manuales también en [masoft.es](https://masoft.es/desca
 
 Cada equipo descarga el correo de su servidor; entre el PC y el móvil solo viaja la configuración (cuentas, colores, agrupaciones, proyectos, reglas, firmas y agenda), por la Wi-Fi, emparejados con un código QR y cifrado.
 
-## Windows 2.9.6
+## Windows 3.3.0
 
-**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MABuzones/releases/tag/escritorio-v2.9.6)
+**Windows 10 / 11 · 64 bits** · [Página de la versión](https://github.com/MaSoft/MABuzones/releases/tag/escritorio-v3.3.0)
 
-- **Instalador:** [`MABuzones_Setup_v2.9.6.exe`](https://github.com/MaSoft/MABuzones/releases/download/escritorio-v2.9.6/MABuzones_Setup_v2.9.6.exe) · 192 MB · SHA-256 `4eec97e58f10dd00ce2d7209e921675e1d6c1f327a86c320552b7c049d81c19b`
-- **Ejecutable único (sin instalar):** [`MABuzones_v2.9.6.exe`](https://github.com/MaSoft/MABuzones/releases/download/escritorio-v2.9.6/MABuzones_v2.9.6.exe) · 273 MB · SHA-256 `3fa60841f26fc8fa1f9cd35741976690f5acc6b362f93dc00b08d49554046bfe`
+- **Instalador:** [`MABuzones_Setup_v3.3.0.exe`](https://github.com/MaSoft/MABuzones/releases/download/escritorio-v3.3.0/MABuzones_Setup_v3.3.0.exe) · 193 MB · SHA-256 `07dcf64879aeb0794e4043dc5713cd1ceab12ced1db0d61f2b91f4fc998a366f`
+- **Ejecutable único (sin instalar):** [`MABuzones_v3.3.0.exe`](https://github.com/MaSoft/MABuzones/releases/download/escritorio-v3.3.0/MABuzones_v3.3.0.exe) · 273 MB · SHA-256 `616fa634f6a8f69dda510e31e73228bfeb2953c6bea335878690a6b1e75574d2`
 
 ### Qué hace
 - Todas tus cuentas en un sitio: IMAP, POP3, Gmail y Outlook.com (iniciando sesión en el navegador), cada una con su color.
@@ -53,11 +53,11 @@ Cada equipo descarga el correo de su servidor; entre el PC y el móvil solo viaj
 | ![Búsqueda y filtros](capturas/08-pc-pc_busqueda.webp)<br>**Búsqueda y filtros.** En la carpeta, el buzón o todas las cuentas. | ![Agenda](capturas/09-pc-pc_agenda.webp)<br>**Agenda.** Citas con aviso creadas desde un correo. |
 | ![Asistente](capturas/10-pc-pc_asistente.webp)<br>**Asistente.** Preguntas sobre tu correo, respondidas en tu equipo. |  |
 
-## Android 1.9.7
+## Android 2.2.0
 
-**Android 13 o superior** · [Página de la versión](https://github.com/MaSoft/MABuzones/releases/tag/android-v1.9.7)
+**Android 13 o superior** · [Página de la versión](https://github.com/MaSoft/MABuzones/releases/tag/android-v2.2.0)
 
-- **APK:** [`MABuzones-1.9.7.apk`](https://github.com/MaSoft/MABuzones/releases/download/android-v1.9.7/MABuzones-1.9.7.apk) · 84,1 MB · SHA-256 `d4e8a829972ad14c28b3e5a4b8ef763ed115cef0dafa802031994447de06308d`
+- **APK:** [`MABuzones-2.2.0.apk`](https://github.com/MaSoft/MABuzones/releases/download/android-v2.2.0/MABuzones-2.2.0.apk) · 84,5 MB · SHA-256 `4a748476cf0a407cb8478df5bc6853cabbae6269a2d4d581640b03a8f75439d9`
 
 ### Qué hace
 - Tus cuentas IMAP, Gmail y Outlook.com en el móvil, cada una con su color, y la Entrada unificada.
